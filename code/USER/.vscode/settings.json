@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "main.h": "c",
+        "delay.h": "c",
+        "stm32f10x.h": "c",
+        "beep.h": "c",
+        "tim3.h": "c",
+        "ultrasonicwave.h": "c",
+        "stdio.h": "c",
+        "rc522.h": "c",
+        "usart.h": "c",
+        "motor.h": "c",
+        "irsearch.h": "c",
+        "timer.h": "c"
+    }
+}
